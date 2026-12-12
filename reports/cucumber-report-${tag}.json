@@ -4,17 +4,17 @@
     "elements": [
       {
         "description": "",
-        "id": "verify-login-functionality-for-various-roles;verify-as-a-admin-,-i-should-able-to-view-validation-message-when-login-with-invalid-username-and-password",
+        "id": "verify-login-functionality-for-various-roles;verify-as-a-admin-,-i-should-view-home-page",
         "keyword": "Scenario",
-        "line": 10,
-        "name": "Verify As a admin , i should able to view validation message when login with invalid username and password",
+        "line": 6,
+        "name": "Verify As a admin , I should view home page",
         "steps": [
           {
             "keyword": "Before",
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 115819005999
+              "duration": 1372377199
             }
           },
           {
@@ -26,35 +26,21 @@
               "location": "steps\\example.ts:10"
             },
             "result": {
-              "status": "failed",
-              "duration": 31620937299,
-              "error_message": "page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://login.salesforce.com/\", waiting until \"load\"\u001b[22m\n\n    at LoginPage.navigate (C:\\Users\\PK Bhargav\\cloned project\\BDDRun\\pages\\BasePage.ts:17:26)\n    at CustomWorld.<anonymous> (C:\\Users\\PK Bhargav\\cloned project\\BDDRun\\steps\\example.ts:12:23)"
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "When ",
-            "line": 11,
-            "name": "I login with username \"admin\" and password \"Admin@123\"",
-            "match": {
-              "location": "steps\\example.ts:15"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
+              "status": "passed",
+              "duration": 3162505500
             }
           },
           {
             "arguments": [],
             "keyword": "Then ",
-            "line": 12,
-            "name": "I should see validation message as \"Error: Please check your username and password. If you still can't log in, contact your Salesforce administrator.\"",
+            "line": 7,
+            "name": "I can see home page",
             "match": {
-              "location": "steps\\example.ts:20"
+              "location": "steps\\example.ts:25"
             },
             "result": {
-              "status": "skipped",
-              "duration": 0
+              "status": "passed",
+              "duration": 86544400
             }
           },
           {
@@ -62,7 +48,78 @@
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 31726548199
+              "duration": 1839993700
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@smoke",
+            "line": 5
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "verify-login-functionality-for-various-roles;verify-as-a-admin-,-i-should-able-to-view-validation-message-when-login-with-invalid-username-and-password",
+        "keyword": "Scenario",
+        "line": 10,
+        "name": "Verify As a admin , i should able to view validation message when login with invalid username and password",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1133791100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 3,
+            "name": "I am on the login page",
+            "match": {
+              "location": "steps\\example.ts:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4944111499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 11,
+            "name": "I login with username \"bhargavafirst@gmail.com\" and password \"Enigma#21\"",
+            "match": {
+              "location": "steps\\example.ts:15"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 10353778500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 12,
+            "name": "I should see validation message as \"Check your login details. If you're still having trouble, verify your credentials or contact your administrator.\"",
+            "match": {
+              "location": "steps\\example.ts:20"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 55790700
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1224726299
             }
           }
         ],
